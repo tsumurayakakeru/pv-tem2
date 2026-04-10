@@ -59,11 +59,11 @@ def main():
 
     # サイドバー（範囲を固定）
     st.sidebar.header("Parameters")
-    r1 = st.sidebar.number_input("R1", value=0.0)
+    r1 = st.sidebar.number_input("R1", value=0.04)
     r2 = st.sidebar.slider("R2 (Active)", 0.2, 0.7, 0.45) # 0.2~0.7
-    r3 = st.sidebar.number_input("R3", value=0.0)
+    r3 = st.sidebar.number_input("R3", value=0.03)
     r4 = st.sidebar.slider("R4 (Active)", 1.0, 10.0, 5.0) # 1.0~10.0
-    r5 = st.sidebar.number_input("R5", value=0.0)
+    r5 = st.sidebar.number_input("R5", value=0.11)
 
     # 予測計算と結果表示
     t2_val = model.evaluate([r1, r2, r3, r4, r5])
